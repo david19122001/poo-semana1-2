@@ -20,6 +20,13 @@ public class Calculadora {
         return resultado;
     }
 
+    public double restar(double a, double b) {
+        double resultado = a - b;
+        totalOperaciones++;
+        historial += a + " - " + b + " = " + resultado + "\n";
+        return resultado;
+    }
+
     public int sumar(int a, int b, int c) {
         return sumaar(a, b) + c;
     }
